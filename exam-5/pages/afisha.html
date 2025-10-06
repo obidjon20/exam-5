@@ -1,0 +1,447 @@
+```html
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>AFISHA — MANHATTAN</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-dark text-light">
+    <nav
+      class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top border-bottom border-secondary"
+    >
+      <div class="container">
+        <a class="navbar-brand fw-bold fs-4" href="#">MANHATTAN</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item">
+              <a class="nav-link text-uppercase px-3" href="../index.html"
+                >Главная</a
+              >
+            </li>
+
+            <li class="nav-item">
+              <a
+                class="nav-link text-uppercase px-3"
+                href="../pages/afisha.html"
+                >Афиша</a
+              >
+            </li>
+
+            <li class="nav-item">
+              <a
+                class="nav-link text-uppercase px-3"
+                href="../pages/galereya.html"
+                >Галерея</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link text-uppercase px-3"
+                href="../pages/kontent.html"
+                >Контакты</a
+              >
+            </li>
+          </ul>
+          <button class="btn btn-outline-light text-uppercase fw-bold">
+            БРОНИРОВАНИЕ
+          </button>
+        </div>
+      </div>
+    </nav>
+    <section class="py-5 text-center">
+      <div class="container">
+        <button class="btn btn-outline-light mb-3">
+          TOP "MANHATTAN" PARTY
+        </button>
+        <h2 class="mb-4">АФИША</h2>
+
+        <div class="row g-4">
+          <!-- Example card (copy / repeat as needed) -->
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <!-- .afisha-card is focusable (tabindex) so keyboard users can trigger it -->
+            <div
+              class="position-relative afisha-card rounded overflow-hidden"
+              tabindex="0"
+            >
+              <img
+                src="../image/photo_2025-10-06_17-47-57.jpg"
+                class="img-fluid w-100 d-block"
+                alt="Final Concert"
+              />
+              <!-- overlay: initially invisible (opacity-0). We'll toggle to opacity-100 via JS -->
+              <div
+                class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-75 text-white d-flex flex-column justify-content-end p-3 opacity-0"
+                aria-hidden="true"
+              >
+                <h5 class="fw-bold mb-1">Final Concert</h5>
+                <div class="small mb-1">📅 12.10.2025 — 19:00</div>
+                <div class="small">💲 50 000 so‘m</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div
+              class="position-relative afisha-card rounded overflow-hidden"
+              tabindex="0"
+            >
+              <img
+                src="../image/pushti.jpg"
+                class="img-fluid w-100 d-block"
+                alt="Rock Night"
+              />
+              <div
+                class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-75 text-white d-flex flex-column justify-content-end p-3 opacity-0"
+                aria-hidden="true"
+              >
+                <h5 class="fw-bold mb-1">Rock Night</h5>
+                <div class="small mb-1">📅 20.10.2025 — 21:00</div>
+                <div class="small">💲 70 000 so‘m</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div
+              class="position-relative afisha-card rounded overflow-hidden"
+              tabindex="0"
+            >
+              <img
+                src="../image/xitoy.jpg"
+                class="img-fluid w-100 d-block"
+                alt="Fontanka Fest"
+              />
+              <div
+                class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-75 text-white d-flex flex-column justify-content-end p-3 opacity-0"
+                aria-hidden="true"
+              >
+                <h5 class="fw-bold mb-1">Fontanka Fest</h5>
+                <div class="small mb-1">📅 25.10.2025 — 18:00</div>
+                <div class="small">💲 Bepul</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div
+              class="position-relative afisha-card rounded overflow-hidden"
+              tabindex="0"
+            >
+              <img
+                src="../image/odam.jpg"
+                class="img-fluid w-100 d-block"
+                alt="DJ Night"
+              />
+              <div
+                class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-75 text-white d-flex flex-column justify-content-end p-3 opacity-0"
+                aria-hidden="true"
+              >
+                <h5 class="fw-bold mb-1">DJ Night</h5>
+                <div class="small mb-1">📅 30.10.2025 — 22:00</div>
+                <div class="small">💲 100 000 so‘m</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row g-4 mt-4">
+          <!-- Example card (copy / repeat as needed) -->
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <!-- .afisha-card is focusable (tabindex) so keyboard users can trigger it -->
+            <div
+              class="position-relative afisha-card rounded overflow-hidden"
+              tabindex="0"
+            >
+              <img
+                src="../image/odam.jpg"
+                class="img-fluid w-100 d-block"
+                alt="Final Concert"
+              />
+              <!-- overlay: initially invisible (opacity-0). We'll toggle to opacity-100 via JS -->
+              <div
+                class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-75 text-white d-flex flex-column justify-content-end p-3 opacity-0"
+                aria-hidden="true"
+              >
+                <h5 class="fw-bold mb-1">Final Concert</h5>
+                <div class="small mb-1">📅 12.10.2025 — 19:00</div>
+                <div class="small">💲 50 000 so‘m</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div
+              class="position-relative afisha-card rounded overflow-hidden"
+              tabindex="0"
+            >
+              <img
+                src="../image/gitara kok.jpg"
+                class="img-fluid w-100 d-block"
+                alt="Rock Night"
+              />
+              <div
+                class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-75 text-white d-flex flex-column justify-content-end p-3 opacity-0"
+                aria-hidden="true"
+              >
+                <h5 class="fw-bold mb-1">Rock Night</h5>
+                <div class="small mb-1">📅 20.10.2025 — 21:00</div>
+                <div class="small">💲 70 000 so‘m</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div
+              class="position-relative afisha-card rounded overflow-hidden"
+              tabindex="0"
+            >
+              <img
+                src="../image/pushti.jpg"
+                class="img-fluid w-100 d-block"
+                alt="Fontanka Fest"
+              />
+              <div
+                class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-75 text-white d-flex flex-column justify-content-end p-3 opacity-0"
+                aria-hidden="true"
+              >
+                <h5 class="fw-bold mb-1">Fontanka Fest</h5>
+                <div class="small mb-1">📅 25.10.2025 — 18:00</div>
+                <div class="small">💲 Bepul</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div
+              class="position-relative afisha-card rounded overflow-hidden"
+              tabindex="0"
+            >
+              <img
+                src="../image/xitoy.jpg"
+                class="img-fluid w-100 d-block"
+                alt="DJ Night"
+              />
+              <div
+                class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-75 text-white d-flex flex-column justify-content-end p-3 opacity-0"
+                aria-hidden="true"
+              >
+                <h5 class="fw-bold mb-1">DJ Night</h5>
+                <div class="small mb-1">📅 30.10.2025 — 22:00</div>
+                <div class="small">💲 100 000 so‘m</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row g-4 mt-4">
+          <!-- Example card (copy / repeat as needed) -->
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <!-- .afisha-card is focusable (tabindex) so keyboard users can trigger it -->
+            <div
+              class="position-relative afisha-card rounded overflow-hidden"
+              tabindex="0"
+            >
+              <img
+                src="../image/xitoy.jpg"
+                class="img-fluid w-100 d-block"
+                alt="Final Concert"
+              />
+              <!-- overlay: initially invisible (opacity-0). We'll toggle to opacity-100 via JS -->
+              <div
+                class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-75 text-white d-flex flex-column justify-content-end p-3 opacity-0"
+                aria-hidden="true"
+              >
+                <h5 class="fw-bold mb-1">Final Concert</h5>
+                <div class="small mb-1">📅 12.10.2025 — 19:00</div>
+                <div class="small">💲 50 000 so‘m</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div
+              class="position-relative afisha-card rounded overflow-hidden"
+              tabindex="0"
+            >
+              <img
+                src="../image/odam.jpg"
+                class="img-fluid w-100 d-block"
+                alt="Rock Night"
+              />
+              <div
+                class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-75 text-white d-flex flex-column justify-content-end p-3 opacity-0"
+                aria-hidden="true"
+              >
+                <h5 class="fw-bold mb-1">Rock Night</h5>
+                <div class="small mb-1">📅 20.10.2025 — 21:00</div>
+                <div class="small">💲 70 000 so‘m</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div
+              class="position-relative afisha-card rounded overflow-hidden"
+              tabindex="0"
+            >
+              <img
+                src="../image/gitara kok.jpg"
+                class="img-fluid w-100 d-block"
+                alt="Fontanka Fest"
+              />
+              <div
+                class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-75 text-white d-flex flex-column justify-content-end p-3 opacity-0"
+                aria-hidden="true"
+              >
+                <h5 class="fw-bold mb-1">Fontanka Fest</h5>
+                <div class="small mb-1">📅 25.10.2025 — 18:00</div>
+                <div class="small">💲 Bepul</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div
+              class="position-relative afisha-card rounded overflow-hidden"
+              tabindex="0"
+            >
+              <img
+                src="../image/pushti.jpg"
+                class="img-fluid w-100 d-block"
+                alt="DJ Night"
+              />
+              <div
+                class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-75 text-white d-flex flex-column justify-content-end p-3 opacity-0"
+                aria-hidden="true"
+              >
+                <h5 class="fw-bold mb-1">DJ Night</h5>
+                <div class="small mb-1">📅 30.10.2025 — 22:00</div>
+                <div class="small">💲 100 000 so‘m</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- .row -->
+      </div>
+      <!-- .container -->
+    </section>
+
+    <!-- CONTACTS (example lower section) -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-4 align-items-stretch">
+          <div class="col-12 col-md-6">
+            <div class="p-4 border border-light rounded text-start">
+              <h5>АДРЕС</h5>
+              <p>Набережная реки Фонтанки, 90</p>
+              <h6>ТЕЛЕФОН</h6>
+              <p>+7 (812) 776-7410</p>
+              <h6>РЕЖИМ РАБОТЫ</h6>
+              <p>Ежедневно: 10:00 — 06:00</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-6">
+            <iframe
+              src="https://maps.google.com/maps?q=Fontanka%20river%20embankment%2090&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              width="100%"
+              height="100%"
+              style="min-height: 300px; border: 0"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="text-center text-secondary py-3">
+      <small>© MANHATTAN — Все права защищены.</small>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+      // Toggle Bootstrap opacity utility classes on hover/focus and on touch (click)
+      (function () {
+        // find all cards
+        const cards = document.querySelectorAll(".afisha-card");
+
+        cards.forEach((card) => {
+          const overlay = card.querySelector(".position-absolute");
+          if (!overlay) return;
+
+          // add smooth transition inline (no external CSS file)
+          // This uses inline style (applied by JS), not a separate stylesheet.
+          overlay.style.transition = "opacity 220ms ease";
+
+          // desktop: show on mouseenter, hide on mouseleave
+          card.addEventListener("mouseenter", () => {
+            overlay.classList.remove("opacity-0");
+            overlay.classList.add("opacity-100");
+            overlay.setAttribute("aria-hidden", "false");
+          });
+          card.addEventListener("mouseleave", () => {
+            overlay.classList.remove("opacity-100");
+            overlay.classList.add("opacity-0");
+            overlay.setAttribute("aria-hidden", "true");
+          });
+
+          // keyboard accessibility: show on focusin, hide on focusout
+          card.addEventListener("focusin", () => {
+            overlay.classList.remove("opacity-0");
+            overlay.classList.add("opacity-100");
+            overlay.setAttribute("aria-hidden", "false");
+          });
+          card.addEventListener("focusout", () => {
+            overlay.classList.remove("opacity-100");
+            overlay.classList.add("opacity-0");
+            overlay.setAttribute("aria-hidden", "true");
+          });
+
+          // mobile: toggle on click/tap (since hover doesn't exist)
+          card.addEventListener("click", (e) => {
+            // if device doesn't support hover, allow tap toggle
+            if (
+              window.matchMedia &&
+              window.matchMedia("(hover: none)").matches
+            ) {
+              const isVisible = overlay.classList.contains("opacity-100");
+              if (isVisible) {
+                overlay.classList.remove("opacity-100");
+                overlay.classList.add("opacity-0");
+                overlay.setAttribute("aria-hidden", "true");
+              } else {
+                overlay.classList.remove("opacity-0");
+                overlay.classList.add("opacity-100");
+                overlay.setAttribute("aria-hidden", "false");
+              }
+              // prevent following links or other clicks if any
+              e.preventDefault();
+            }
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>
+```

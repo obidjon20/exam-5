@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MANHATTAN - Ресторан и Бар</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body
+    class="bg-dark text-white row"
+    style="
+      background-color: #2b1810 !important;
+      font-family: 'Montserrat', sans-serif;
+    "
+  >
+    <!-- Navigation -->
+    <nav
+      class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top border-bottom border-secondary"
+    >
+      <div class="container">
+        <a class="navbar-brand fw-bold fs-4" href="#">MANHATTAN</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item">
+              <a class="nav-link text-uppercase px-3" href="./index.html"
+                >Главная</a
+              >
+            </li>
+           
+            <li class="nav-item">
+              <a class="nav-link text-uppercase px-3" href="./pages/afisha.html">Афиша</a>
+            </li>
+          
+            <li class="nav-item">
+              <a class="nav-link text-uppercase px-3" href="./pages/galereya.html"
+                >Галерея</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-uppercase px-3" href="./pages/kontent.html"
+                >Контакты</a
+              >
+            </li>
+          </ul>
+          <button class="btn btn-outline-light text-uppercase fw-bold">
+            БРОНИРОВАНИЕ
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-dark py-5" style="margin-top: 80px; min-height: 100vh">
+      <div class="container py-5">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <span
+              class="badge bg-warning text-dark px-4 py-2 mb-3 text-uppercase"
+              >SINCE 2008</span
+            >
+            <h1 class="fw-bold text-uppercase md-4">
+              TRUE. FONTANKA.<br />UNDERGROUND.
+            </h1>
+            <p class="lead text-white-50 mb-4">
+              Существуя более 15 лет, мы успели повидать многое. Мы создали
+              атмосферу и передаем ее в каждой детали, в каждом блюде, созданном
+              для вас нашими поварами.
+            </p>
+          </div>
+          <div class="col-lg-6">
+            <img
+              src="https://images.pexels.com/photos/941861/pexels-photo-941861.jpeg?auto=compress&cs=tinysrgb&w=800"
+              alt="Restaurant Interior"
+              class="img-fluid rounded-4 shadow-lg"
+            />
+          </div>
+        </div>
+
+        <!-- Events Sidebar -->
+        <div
+          class="position-fixed end-0 bg-dark p-4 rounded-4 shadow-lg d-none d-xl-block"
+          style="top: 120px; width: 320px; z-index: 100"
+        >
+          <div class="d-flex justify-content-between mb-3">
+            <h5 class="text-uppercase fw-bold">Кампания</h5>
+            <h5 class="text-uppercase fw-bold">Events</h5>
+          </div>
+          <div class="row g-2">
+            <div class="col-6">
+              <div class="position-relative">
+                <img
+                  src="https://images.pexels.com/photos/1267320/pexels-photo-1267320.jpeg?auto=compress&cs=tinysrgb&w=300"
+                  alt="Event"
+                  class="img-fluid rounded-3"
+                />
+                <span
+                  class="position-absolute bottom-0 start-0 badge bg-dark m-2"
+                  style="font-size: 0.7rem"
+                  >12/03 MONDAY</span
+                >
+              </div>
+            </div>
+            <div class="col-6">
+              <img
+                src="https://images.pexels.com/photos/2747449/pexels-photo-2747449.jpeg?auto=compress&cs=tinysrgb&w=300"
+                alt="Event"
+                class="img-fluid rounded-3"
+              />
+            </div>
+            <div class="col-6">
+              <div class="position-relative">
+                <img
+                  src="https://images.pexels.com/photos/1105666/pexels-photo-1105666.jpeg?auto=compress&cs=tinysrgb&w=300"
+                  alt="Event"
+                  class="img-fluid rounded-3"
+                />
+                <span
+                  class="position-absolute bottom-0 start-0 badge bg-dark m-2"
+                  style="font-size: 0.7rem"
+                  >12/03 MONDAY</span
+                >
+              </div>
+            </div>
+            <div class="col-6">
+              <img
+                src="https://images.pexels.com/photos/1540406/pexels-photo-1540406.jpeg?auto=compress&cs=tinysrgb&w=300"
+                alt="Event"
+                class="img-fluid rounded-3"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Top Manhattan Events -->
+    <section class="bg-dark py-5">
+      <div class="container text-center">
+        <p
+          class="text-warning text-uppercase fw-bold mb-2"
+          style="letter-spacing: 2px"
+        >
+          TOP "MANHATTAN" EVENTS
+        </p>
+        <h2 class="display-3 fw-bold text-uppercase">КУХНЯ</h2>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="bg-dark py-5" id="menu">
+      <div class="container">
+        <div class="row g-4">
+          <!-- Menu Item 1 -->
+          <div class="col-lg-6">
+            <div class="card bg-secondary border-warning h-100">
+              <div class="card-body d-flex align-items-center gap-3">
+                <img
+                  src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300"
+                  alt="Dish"
+                  class="rounded-3"
+                  style="width: 150px; height: 150px; object-fit: cover"
+                />
+                <div class="flex-grow-1">
+                  <h5 class="card-title text-uppercase fw-bold">АНЕТ БОНЕС.</h5>
+                  <p class="card-text text-white-50">
+                    Брокколи на гриле, хрустящий тофу на лаве салата с томатами
+                    черри, та моя ананса и вкусный соевый майонез.
+                  </p>
+                  <button class="btn btn-outline-light btn-sm text-uppercase">
+                    ВИЙ +
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Menu Item 2 -->
+          <div class="col-lg-6">
+            <div class="card bg-secondary border-warning h-100">
+              <div class="card-body d-flex align-items-center gap-3">
+                <img
+                  src="https://images.pexels.com/photos/262959/pexels-photo-262959.jpeg?auto=compress&cs=tinysrgb&w=300"
+                  alt="Dish"
+                  class="rounded-3"
+                  style="width: 150px; height: 150px; object-fit: cover"
+                />
+                <div class="flex-grow-1">
+                  <h5 class="card-title text-uppercase fw-bold">АНЕТ БОНЕС.</h5>
+                  <p class="card-text text-white-50">
+                    Мы поражаем гостями золотой кнели под весь холодильник из
+                    лосося, который имеет нежным крутость.
+                  </p>
+                  <button class="btn btn-outline-light btn-sm text-uppercase">
+                    ВИЙ +
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Menu Item 3 -->
+          <div class="col-lg-6">
+            <div class="card bg-secondary border-warning h-100">
+              <div class="card-body d-flex align-items-center gap-3">
+                <img
+                  src="https://images.pexels.com/photos/1099680/pexels-photo-1099680.jpeg?auto=compress&cs=tinysrgb&w=300"
+                  alt="Dish"
+                  class="rounded-3"
+                  style="width: 150px; height: 150px; object-fit: cover"
+                />
+                <div class="flex-grow-1">
+                  <h5 class="card-title text-uppercase fw-bold">АНЕТ БОНЕС.</h5>
+                  <p class="card-text text-white-50">
+                    Наш провернный этот маленький супы, готовый и высоковитый
+                    супер, такси. Красота мне оживание меня сопровождает всякий,
+                    что.
+                  </p>
+                  <button class="btn btn-outline-light btn-sm text-uppercase">
+                    ВИЙ +
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Menu Item 4 -->
+          <div class="col-lg-6">
+            <div class="card bg-secondary border-warning h-100">
+              <div class="card-body d-flex align-items-center gap-3">
+                <img
+                  src="https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?auto=compress&cs=tinysrgb&w=300"
+                  alt="Dish"
+                  class="rounded-3"
+                  style="width: 150px; height: 150px; object-fit: cover"
+                />
+                <div class="flex-grow-1">
+                  <h5 class="card-title text-uppercase fw-bold">АНЕТ БОНЕС.</h5>
+                  <p class="card-text text-white-50">
+                    Мы ценим вас как истинных качественный гости, которые
+                    заслуживают использования высокого вкуса.
+                  </p>
+                  <button class="btn btn-outline-light btn-sm text-uppercase">
+                    ВИЙ +
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Menu Item 5 -->
+          <div class="col-lg-6">
+            <div class="card bg-secondary border-warning h-100">
+              <div class="card-body d-flex align-items-center gap-3">
+                <img
+                  src="https://images.pexels.com/photos/1109197/pexels-photo-1109197.jpeg?auto=compress&cs=tinysrgb&w=300"
+                  alt="Dish"
+                  class="rounded-3"
+                  style="width: 150px; height: 150px; object-fit: cover"
+                />
+                <div class="flex-grow-1">
+                  <h5 class="card-title text-uppercase fw-bold">АНЕТ БОНЕС.</h5>
+                  <p class="card-text text-white-50">
+                    Высоких лет на гаранже. Нежно лутельные приправы с вишей
+                    смогут творог хрустим порошком, местной жилищью.
+                  </p>
+                  <button class="btn btn-outline-light btn-sm text-uppercase">
+                    ВИЙ +
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Menu Item 6 -->
+          <div class="col-lg-6">
+            <div class="card bg-secondary border-warning h-100">
+              <div class="card-body d-flex align-items-center gap-3">
+                <img
+                  src="https://images.pexels.com/photos/1092730/pexels-photo-1092730.jpeg?auto=compress&cs=tinysrgb&w=300"
+                  alt="Dish"
+                  class="rounded-3"
+                  style="width: 150px; height: 150px; object-fit: cover"
+                />
+                <div class="flex-grow-1">
+                  <h5 class="card-title text-uppercase fw-bold">АНЕТ БОНЕС.</h5>
+                  <p class="card-text text-white-50">
+                    Хотеров эксперти на коллегах. Всегда что кг и уровень
+                    порциям, хреновых начальных эффектов один поверх способы.
+                  </p>
+                  <button class="btn btn-outline-light btn-sm text-uppercase">
+                    ВИЙ +
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-5">
+          <button class="btn btn-warning btn-lg text-uppercase fw-bold px-5">
+            ВСЕ МЕНЮ
+          </button>
+        </div>
+
+        <!-- Navigation Arrows -->
+        <div class="d-flex justify-content-center gap-3 mt-4">
+          <button
+            class="btn btn-outline-warning rounded-circle"
+            style="width: 50px; height: 50px"
+          >
+            &lt;
+          </button>
+          <button
+            class="btn btn-outline-warning rounded-circle"
+            style="width: 50px; height: 50px"
+          >
+            &gt;
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bankets Section -->
+    <section class="bg-dark py-5">
+      <div class="container py-5">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <p
+              class="text-warning text-uppercase fw-bold mb-2"
+              style="letter-spacing: 2px"
+            >
+              TOP "MANHATTAN" EVENTS
+            </p>
+            <h2 class="display-4 fw-bold text-uppercase mb-4">БАНКЕТЫ</h2>
+            <p class="text-white-50 mb-3">
+              Будет мидии устрица по процессуют. Создаст трансформ что
+              заказываете на всеобщим банкета, исполним оценка их меню лучшим
+              дополнением. Брат хозял нам легко кажето. Лучит только оценит нас
+              блюд. Более усладим как на пир, исполним не будет опасение в
+              телега что виталья тебе так пониз ос крутота из всей самых не
+              приняты на гиру.
+            </p>
+            <p class="text-white-50 mb-4">
+              Вы головке какой истории Манхэттена спроса есть создание самым
+              музыкальных, гур местовый и виталем создан элвам, кишает ес другом
+              гостей только лишь готовых хозяин устрица.
+            </p>
+            <button class="btn btn-outline-light text-uppercase fw-bold">
+              ПОДРОБНЕЕ
+            </button>
+          </div>
+          <div class="col-lg-6">
+            <img
+              src="https://images.pexels.com/photos/1395964/pexels-photo-1395964.jpeg?auto=compress&cs=tinysrgb&w=800"
+              alt="Banket"
+              class="img-fluid rounded-4 shadow-lg mb-3"
+            />
+            <img
+              src="https://images.pexels.com/photos/2788792/pexels-photo-2788792.jpeg?auto=compress&cs=tinysrgb&w=800"
+              alt="Banket"
+              class="img-fluid rounded-4 shadow-lg"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tourists Section -->
+    <section class="bg-dark py-5">
+      <div class="container py-5">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 order-lg-1">
+            <img
+              src="https://images.pexels.com/photos/1581384/pexels-photo-1581384.jpeg?auto=compress&cs=tinysrgb&w=800"
+              alt="Tourist"
+              class="img-fluid rounded-4 shadow-lg"
+            />
+          </div>
+          <div class="col-lg-6 order-lg-2">
+            <p
+              class="text-warning text-uppercase fw-bold mb-2"
+              style="letter-spacing: 2px"
+            >
+              TOP "MANHATTAN" TOURISTS
+            </p>
+            <h2 class="display-4 fw-bold text-uppercase mb-4">ТУРИСТЫ</h2>
+            <p class="text-white-50 mb-3">
+              Орем унаем таттата-ус исполнить. Строите вишенском трассом перед
+              созданию, наливает мы мзада передана кок местного. Карта для с
+              посетит которое созвал мелочным виром реставаро оценка стоем
+              строем построен рас те, наших начнеут и тако также нагревания
+              кость. Струн стапреем об есть есть тако в кульсор, нечего мира
+              возможен.
+            </p>
+            <p class="text-white-50 mb-4">
+              Вы головках каждой посльским Матхэттена что сдадя что будет тоже
+              турист процечесних его реставает перея осмытьли, эстам на есть
+              хостро посети нест построиж.
+            </p>
+            <button class="btn btn-outline-light text-uppercase fw-bold">
+              ПОДРОБНЕЕ
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hero Section -->
+    <div class="container-fluid py-5">
+      <div class="row justify-content-center">
+        <div class="col-12 text-center">
+          <div
+            class="bg-white text-dark d-inline-block px-4 py-2 mb-3 fw-bold"
+            style="font-size: 12px; letter-spacing: 2px"
+          >
+            TOP "MANHATTAN" PARTY
+          </div>
+          <h1 class="display-3 fw-bold mb-5" style="letter-spacing: 8px">
+            ТЕХРАЙДЕР
+          </h1>
+        </div>
+      </div>
+
+      <div class="row justify-content-center">
+        <!-- Equipment Menu -->
+        <div class="col-lg-4 col-md-6 col-12 mb-4 mb-lg-0">
+          <div
+            class="accordion"
+            id="equipmentAccordion"
+            style="background-color: #d2691e"
+          >
+            <!-- Loudspeakers -->
+            <div
+              class="accordion-item border-0"
+              style="background-color: #d2691e"
+            >
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button text-white fw-bold p-3 border-0 shadow-none"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#loudspeakers"
+                  style="
+                    background-color: #d2691e;
+                    font-size: 14px;
+                    letter-spacing: 2px;
+                  "
+                >
+                  LOUDSPEAKERS
+                </button>
+              </h2>
+              <div
+                id="loudspeakers"
+                class="accordion-collapse collapse show"
+                data-bs-parent="#equipmentAccordion"
+              >
+                <div
+                  class="accordion-body px-3"
+                  style="background-color: #d2691e"
+                >
+                  <ul class="list-unstyled mb-0">
+                    <li class="py-2" style="font-size: 13px">
+                      • Активная система JBL PRX ONE 2.5
+                    </li>
+                    <li class="py-2" style="font-size: 13px">
+                      • Комплект стоек JBL-UB TRIPOD 2 5
+                    </li>
+                    <li class="py-2" style="font-size: 13px">
+                      • Комплект кабелей JBL-UB TRIPOD 1 5
+                    </li>
+                    <li class="py-2" style="font-size: 13px">
+                      • Кабели питания Yamaha HTRV-3200 2 5
+                    </li>
+                    <li class="py-2" style="font-size: 13px">
+                      • Активная панель мультиум 8DIN 1 5
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Amplifier -->
+            <div
+              class="accordion-item border-0 border-top"
+              style="
+                background-color: #d2691e;
+                border-color: rgba(255, 255, 255, 0.2) !important;
+              "
+            >
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed text-white fw-bold p-3 border-0 shadow-none"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#amplifier"
+                  style="
+                    background-color: #d2691e;
+                    font-size: 14px;
+                    letter-spacing: 2px;
+                  "
+                >
+                  AMPLIFIER
+                </button>
+              </h2>
+              <div
+                id="amplifier"
+                class="accordion-collapse collapse"
+                data-bs-parent="#equipmentAccordion"
+              >
+                <div
+                  class="accordion-body px-3"
+                  style="background-color: #d2691e; font-size: 13px"
+                >
+                  Оборудование скоро будет добавлено
+                </div>
+              </div>
+            </div>
+
+            <!-- FOH -->
+            <div
+              class="accordion-item border-0 border-top"
+              style="
+                background-color: #d2691e;
+                border-color: rgba(255, 255, 255, 0.2) !important;
+              "
+            >
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed text-white fw-bold p-3 border-0 shadow-none"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#foh"
+                  style="
+                    background-color: #d2691e;
+                    font-size: 14px;
+                    letter-spacing: 2px;
+                  "
+                >
+                  FOH
+                </button>
+              </h2>
+              <div
+                id="foh"
+                class="accordion-collapse collapse"
+                data-bs-parent="#equipmentAccordion"
+              >
+                <div
+                  class="accordion-body px-3"
+                  style="background-color: #d2691e; font-size: 13px"
+                >
+                  Оборудование скоро будет добавлено
+                </div>
+              </div>
+            </div>
+
+            <!-- Backline -->
+            <div
+              class="accordion-item border-0 border-top"
+              style="
+                background-color: #d2691e;
+                border-color: rgba(255, 255, 255, 0.2) !important;
+              "
+            >
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed text-white fw-bold p-3 border-0 shadow-none"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#backline"
+                  style="
+                    background-color: #d2691e;
+                    font-size: 14px;
+                    letter-spacing: 2px;
+                  "
+                >
+                  BACKLINE
+                </button>
+              </h2>
+              <div
+                id="backline"
+                class="accordion-collapse collapse"
+                data-bs-parent="#equipmentAccordion"
+              >
+                <div
+                  class="accordion-body px-3"
+                  style="background-color: #d2691e; font-size: 13px"
+                >
+                  Оборудование скоро будет добавлено
+                </div>
+              </div>
+            </div>
+
+            <!-- Microphone Set -->
+            <div
+              class="accordion-item border-0 border-top"
+              style="
+                background-color: #d2691e;
+                border-color: rgba(255, 255, 255, 0.2) !important;
+              "
+            >
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed text-white fw-bold p-3 border-0 shadow-none"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#microphone"
+                  style="
+                    background-color: #d2691e;
+                    font-size: 14px;
+                    letter-spacing: 2px;
+                  "
+                >
+                  MICROPHONE SET
+                </button>
+              </h2>
+              <div
+                id="microphone"
+                class="accordion-collapse collapse"
+                data-bs-parent="#equipmentAccordion"
+              >
+                <div
+                  class="accordion-body px-3"
+                  style="background-color: #d2691e; font-size: 13px"
+                >
+                  Оборудование скоро будет добавлено
+                </div>
+              </div>
+            </div>
+
+            <!-- DJ Equipment -->
+            <div
+              class="accordion-item border-0 border-top"
+              style="
+                background-color: #d2691e;
+                border-color: rgba(255, 255, 255, 0.2) !important;
+              "
+            >
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed text-white fw-bold p-3 border-0 shadow-none"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#dj"
+                  style="
+                    background-color: #d2691e;
+                    font-size: 14px;
+                    letter-spacing: 2px;
+                  "
+                >
+                  DJ EQUIPMENT
+                </button>
+              </h2>
+              <div
+                id="dj"
+                class="accordion-collapse collapse"
+                data-bs-parent="#equipmentAccordion"
+              >
+                <div
+                  class="accordion-body px-3"
+                  style="background-color: #d2691e; font-size: 13px"
+                >
+                  Оборудование скоро будет добавлено
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sound Engineers Section -->
+        <div class="col-lg-6 col-md-6 col-12">
+          <div class="text-center mb-4">
+            <h2
+              class="fw-bold mb-4"
+              style="font-size: clamp(1.5rem, 3vw, 2rem); letter-spacing: 4px"
+            >
+              ЗВУКОРЕЖИССЕРЫ<br />КЛУБА МАНХЭТТЕН
+            </h2>
+          </div>
+
+          <div class="row justify-content-center">
+            <!-- Engineer 1 -->
+            <div class="col-sm-6 col-12 mb-4">
+              <div class="mb-3">
+                <img
+                  src="https://images.pexels.com/photos/1763075/pexels-photo-1763075.jpeg?auto=compress&cs=tinysrgb&w=600"
+                  alt="Изотов Константин"
+                  class="w-100"
+                  style="height: 300px; object-fit: cover"
+                />
+              </div>
+              <div class="text-center">
+                <h5
+                  class="fw-bold mb-1"
+                  style="font-size: 16px; letter-spacing: 2px"
+                >
+                  ИЗОТОВ
+                </h5>
+                <p class="mb-3" style="font-size: 14px; letter-spacing: 1px">
+                  КОНСТАНТИН
+                </p>
+                <div class="d-flex justify-content-center gap-2">
+                  <a
+                    href="#"
+                    class="btn text-white d-flex align-items-center justify-content-center"
+                    style="width: 40px; height: 40px; background-color: #5d4037"
+                    >VK</a
+                  >
+                  <a
+                    href="#"
+                    class="btn text-white d-flex align-items-center justify-content-center"
+                    style="width: 40px; height: 40px; background-color: #d2691e"
+                    >TG</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Engineer 2 -->
+            <div class="col-sm-6 col-12 mb-4">
+              <div class="mb-3">
+                <img
+                  src="https://images.pexels.com/photos/1954524/pexels-photo-1954524.jpeg?auto=compress&cs=tinysrgb&w=600"
+                  alt="Денис Козиев"
+                  class="w-100"
+                  style="height: 300px; object-fit: cover"
+                />
+              </div>
+              <div class="text-center">
+                <h5
+                  class="fw-bold mb-1"
+                  style="font-size: 16px; letter-spacing: 2px"
+                >
+                  ДЕНИС
+                </h5>
+                <p class="mb-3" style="font-size: 14px; letter-spacing: 1px">
+                  КОЗИЕВ
+                </p>
+                <div class="d-flex justify-content-center gap-2">
+                  <a
+                    href="#"
+                    class="btn text-white d-flex align-items-center justify-content-center"
+                    style="width: 40px; height: 40px; background-color: #5d4037"
+                    >VK</a
+                  >
+                  <a
+                    href="#"
+                    class="btn text-white d-flex align-items-center justify-content-center"
+                    style="width: 40px; height: 40px; background-color: #d2691e"
+                    >TG</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Section -->
+    <div class="container-fluid py-5">
+      <div class="row justify-content-center">
+        <div class="col-12 text-center mb-5">
+          <div
+            class="bg-white text-dark d-inline-block px-4 py-2 mb-3 fw-bold"
+            style="font-size: 12px; letter-spacing: 2px"
+          >
+            TOP "MANHATTAN" PLACE
+          </div>
+          <h2 class="display-5 fw-bold" style="letter-spacing: 6px">
+            КОНТАКТЫ
+          </h2>
+        </div>
+      </div>
+
+      <div class="row justify-content-center">
+        <!-- Contact Info -->
+        <div class="col-lg-3 col-md-5 col-12 mb-4 mb-lg-0">
+          <div
+            class="border p-4"
+            style="
+              background-color: rgba(0, 0, 0, 0.3);
+              border-color: #8b4513 !important;
+              border-width: 2px !important;
+            "
+          >
+            <div class="mb-4">
+              <h6
+                class="fw-bold mb-3"
+                style="font-size: 12px; letter-spacing: 2px"
+              >
+                АДРЕС
+              </h6>
+              <p style="font-size: 14px; line-height: 1.6">
+                Набережная реки Фонтанка, 90 Офис Б<br />
+                офис в бизнес-центре
+              </p>
+            </div>
+
+            <div class="mb-4">
+              <h6
+                class="fw-bold mb-3"
+                style="font-size: 12px; letter-spacing: 2px"
+              >
+                ТЕЛЕФОН
+              </h6>
+              <p style="font-size: 14px">+7 (812) 776-7410</p>
+            </div>
+
+            <div class="mb-4">
+              <h6
+                class="fw-bold mb-3"
+                style="font-size: 12px; letter-spacing: 2px"
+              >
+                РЕЖИМ РАБОТЫ
+              </h6>
+              <p style="font-size: 14px">Ежедневно с 10:00 до 06:00</p>
+            </div>
+
+            <div
+              class="border-top pt-4 mt-4"
+              style="border-color: rgba(255, 255, 255, 0.2) !important"
+            >
+              <div class="mb-4">
+                <h6
+                  class="fw-bold mb-3"
+                  style="font-size: 12px; letter-spacing: 2px"
+                >
+                  ДИРЕКТОР
+                </h6>
+                <p class="mb-1" style="font-size: 14px">Степан Михальчук</p>
+                <p class="opacity-75" style="font-size: 13px">
+                  +7(921) 928-48-60
+                </p>
+              </div>
+
+              <div>
+                <h6
+                  class="fw-bold mb-3"
+                  style="font-size: 12px; letter-spacing: 2px"
+                >
+                  АРТ-ДИРЕКТОР
+                </h6>
+                <p class="mb-1" style="font-size: 14px">Илхом Юнусов</p>
+                <p class="opacity-75" style="font-size: 13px">
+                  +7(911) 915-43-30
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Map -->
+        <div class="col-lg-7 col-md-7 col-12">
+          <div
+            id="map"
+            class="border"
+            style="
+              height: 500px;
+              border-color: #8b4513 !important;
+              border-width: 2px !important;
+            "
+          >
+           <iframe
+              src="https://maps.google.com/maps?q=Fontanka%20river%20embankment%2090&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              width="100%"
+              height="100%"
+              style="min-height: 300px; border: 0"
+              loading="lazy"
+              allowfullscreen
+            ></iframe></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div
+      class="container-fluid py-4 border-top"
+      style="border-color: rgba(255, 255, 255, 0.1) !important"
+    >
+      <div class="row">
+        <div class="col-12 text-center">
+          <p class="opacity-50 mb-0" style="font-size: 12px">
+            © 2024 ТЕХРАЙДЕР. Все права защищены.
+          </p>
+        </div>
+      </div>
+    </div>
+       
+          </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
